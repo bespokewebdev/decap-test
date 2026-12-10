@@ -1,0 +1,11 @@
+{
+  "posts": [
+    {
+      "title": "Hello world",
+      "date": "2026-12-11",
+      "image": "",
+      "body": "Hi! This blog is live!!!",
+      "published": true
+    }
+  ]
+}
