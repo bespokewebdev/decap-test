@@ -1,0 +1,26 @@
+backend:
+  name: github
+  repo: bespokewebdev/decap-test
+  branch: main
+
+media_folder: "images"
+public_folder: "/decap-test/images"
+
+collections:
+  - name: "site"
+    label: "Blog"
+    files:
+      - name: "posts"
+        label: "Posts"
+        file: "content/posts.json"
+        fields:
+          - label: "Posts"
+            name: "posts"
+            widget: "list"
+            summary: "{{fields.date}} — {{fields.title}}"
+            fields:
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Date", name: "date", widget: "datetime", format: "YYYY-MM-DD", time_format: false }
+              - { label: "Cover image", name: "image", widget: "image", required: false }
+              - { label: "Body", name: "body", widget: "markdown" }
+              - { label: "Published", name: "published", widget: "boolean", default: true }
